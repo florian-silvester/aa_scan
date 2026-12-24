@@ -109,6 +109,9 @@ export default defineConfig({
                     S.listItem()
                       .title('All Articles')
                       .child(S.documentTypeList('article').title('All Articles')),
+                    S.listItem()
+                      .title('Featured on the Landing Page')
+                      .child(S.documentTypeList('article').title('Featured on the Landing Page').filter('_type == "article" && featured == true')),
                     S.divider(),
                     S.listItem()
                       .title('Published Articles')

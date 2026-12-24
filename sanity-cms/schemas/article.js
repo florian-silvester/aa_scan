@@ -1,3 +1,6 @@
+import {LandingImageInput} from '../components/LandingImageInput'
+import {screenProblem} from '../lib/screenImage'
+
 export default {
   name: 'article',
   title: 'Article',
@@ -8,6 +11,7 @@ export default {
     {name: 'images', title: 'Images'},
     {name: 'final', title: 'Connections'},
     {name: 'publication', title: 'Publication Info'},
+    {name: 'landing', title: 'Landing Page'},
   ],
   fieldsets: [
     {
@@ -634,6 +638,38 @@ export default {
       group: 'publication',
       fieldset: 'publicationDetails',
       description: 'Credit line on the story page, as written (e.g. "Robbie Lawrence, Mathias Rümmler")'
+    },
+
+    // LANDING PAGE
+    {
+      name: 'featured',
+      title: 'Featured on the landing page',
+      type: 'boolean',
+      group: 'landing',
+      description:
+        'The website opens with the featured articles, the newest Publication Date first, four at most. While none is featured, it shows the three newest.'
+    },
+    {
+      name: 'landingImage',
+      title: 'Landing Page Image',
+      type: 'image',
+      group: 'landing',
+      description:
+        'Fills the whole screen: landscape, at least 2000 pixels wide. Left empty, the Hero Image is used.',
+      options: {hotspot: true},
+      components: {input: LandingImageInput},
+      validation: Rule =>
+        Rule.custom((image, {document}) => {
+          if (image?.asset) {
+            const problem = screenProblem(image)
+            return problem ? `This picture ${problem}. Pick a landscape picture at least 2000 pixels wide.` : true
+          }
+          if (!document?.featured) return true
+          const problem = screenProblem(document.heroImage)
+          return problem
+            ? `The Hero Image ${problem}. To feature this article, pick a landscape picture at least 2000 pixels wide here.`
+            : true
+        })
     }
   ],
   preview: {
