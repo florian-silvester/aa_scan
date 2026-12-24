@@ -8,8 +8,8 @@ export default {
       title: 'Image Group Reference',
       type: 'string',
       options: {
-        // 1–4 are the Image Sets, 5 and up the More Image Groups, in their order
-        list: Array.from({length: 24}, (_, index) => ({
+        // 1–4 are the fixed sets, 5 and up the groups added below them, in their order
+        list: Array.from({length: 40}, (_, index) => ({
           title: `Images ${index + 1}`,
           value: `images${index + 1}`
         }))

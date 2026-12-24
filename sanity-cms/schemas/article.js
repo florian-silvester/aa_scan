@@ -26,23 +26,23 @@ export default {
     },
     {
       name: 'imageSet1',
-      title: 'Image Set 1',
-      options: {collapsible: true, collapsed: false}
+      title: 'Images 1',
+      options: {collapsible: true, collapsed: true}
     },
     {
       name: 'imageSet2',
-      title: 'Image Set 2',
-      options: {collapsible: true, collapsed: false}
+      title: 'Images 2',
+      options: {collapsible: true, collapsed: true}
     },
     {
       name: 'imageSet3',
-      title: 'Image Set 3',
-      options: {collapsible: true, collapsed: false}
+      title: 'Images 3',
+      options: {collapsible: true, collapsed: true}
     },
     {
       name: 'imageSet4',
-      title: 'Image Set 4',
-      options: {collapsible: true, collapsed: false}
+      title: 'Images 4',
+      options: {collapsible: true, collapsed: true}
     }
   ],
   fields: [
@@ -554,11 +554,11 @@ export default {
     // IMAGE GROUPS 5 AND UP
     {
       name: 'imageGroups',
-      title: 'More Image Groups',
+      title: 'Images 5, 6, 7 and so on: add as many groups as you want',
       type: 'array',
       group: 'images',
       description:
-        'For stories with more than four groups: as many as you need, one or two pictures each. The first one here is Images 5, the next Images 6, and so on. Place each in the text with an Image Group block; any you do not place follow at the end.',
+        'There is no limit. Each group holds one or two pictures; drag the groups to change their order. The first one here is Images 5, the next Images 6, and so on. To place a group in the text, add an Image Group block there and pick its number; any you do not place follow at the end.',
       of: [
         {
           type: 'object',
@@ -589,6 +589,21 @@ export default {
               ],
               options: {layout: 'grid'},
               validation: Rule => Rule.min(1).max(2).error('A group has one or two pictures.')
+            },
+            {
+              name: 'layout',
+              title: 'Layout',
+              type: 'string',
+              description: 'Full: both pictures the same width. Main: one large, one smaller. Empty means Main.',
+              options: {
+                list: [
+                  {title: 'Full', value: 'Full'},
+                  {title: 'Main', value: 'Main'},
+                  {title: 'Small', value: 'Small'},
+                  {title: 'Sticky left', value: 'Sticky left'},
+                  {title: 'Sticky right', value: 'Sticky right'}
+                ]
+              }
             }
           ],
           preview: {
