@@ -196,7 +196,7 @@ export default {
       title: 'Full Article Text',
       type: 'object',
       group: 'hero',
-      description: 'Article body text. Insert Image Group blocks where images should appear.',
+      description: 'Article body text. Insert Image Group blocks where images should appear. Their places in the German text count for both languages, so English and German always have the same layout.',
       fields: [
         {
           name: 'en',
