@@ -551,6 +551,60 @@ export default {
       ]
     },
 
+    // IMAGE GROUPS 5 AND UP
+    {
+      name: 'imageGroups',
+      title: 'More Image Groups',
+      type: 'array',
+      group: 'images',
+      description:
+        'For stories with more than four groups: as many as you need, one or two pictures each. The first one here is Images 5, the next Images 6, and so on. Place each in the text with an Image Group block; any you do not place follow at the end.',
+      of: [
+        {
+          type: 'object',
+          name: 'imageGroup',
+          title: 'Image Group',
+          fields: [
+            {
+              name: 'images',
+              title: 'Images',
+              type: 'array',
+              description: 'One picture stands alone, two stand side by side. Click a picture to add its caption.',
+              of: [
+                {
+                  type: 'image',
+                  options: {hotspot: true},
+                  fields: [
+                    {
+                      name: 'caption',
+                      title: 'Caption',
+                      type: 'object',
+                      fields: [
+                        {name: 'en', title: 'English', type: 'text', rows: 2},
+                        {name: 'de', title: 'German', type: 'text', rows: 2}
+                      ]
+                    }
+                  ]
+                }
+              ],
+              options: {layout: 'grid'},
+              validation: Rule => Rule.min(1).max(2).error('A group has one or two pictures.')
+            }
+          ],
+          preview: {
+            select: {first: 'images.0', second: 'images.1', caption: 'images.0.caption.en'},
+            prepare({first, second, caption}) {
+              return {
+                title: second ? 'Two pictures' : first ? 'One picture' : 'No picture yet',
+                subtitle: caption,
+                media: first
+              }
+            }
+          }
+        }
+      ]
+    },
+
     // FINAL SECTION
     {
       name: 'sectionFinalImage1',

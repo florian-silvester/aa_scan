@@ -22,6 +22,7 @@ export function LandingImageInput(props) {
   const pictures = [
     article.heroImage,
     ...SECTIONS.flatMap((name) => article[name] || []),
+    ...(article.imageGroups || []).flatMap((group) => group.images || []),
     article.sectionFinalImage1,
   ].filter((image) => {
     const ref = image?.asset?._ref

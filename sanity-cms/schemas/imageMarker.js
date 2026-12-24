@@ -8,12 +8,11 @@ export default {
       title: 'Image Group Reference',
       type: 'string',
       options: {
-        list: [
-          {title: 'Images 1', value: 'images1'},
-          {title: 'Images 2', value: 'images2'},
-          {title: 'Images 3', value: 'images3'},
-          {title: 'Images 4', value: 'images4'}
-        ]
+        // 1–4 are the Image Sets, 5 and up the More Image Groups, in their order
+        list: Array.from({length: 24}, (_, index) => ({
+          title: `Images ${index + 1}`,
+          value: `images${index + 1}`
+        }))
       },
       validation: Rule => Rule.required()
     }
