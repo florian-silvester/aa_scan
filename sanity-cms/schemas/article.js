@@ -9,6 +9,7 @@ export default {
     {name: 'metadata', title: 'Metadata'},
     {name: 'hero', title: 'Hero Section'},
     {name: 'images', title: 'Images'},
+    {name: 'moreImages', title: 'More Image Groups'},
     {name: 'final', title: 'Connections'},
     {name: 'publication', title: 'Publication Info'},
     {name: 'landing', title: 'Landing Page'},
@@ -27,22 +28,23 @@ export default {
     {
       name: 'imageSet1',
       title: 'Images 1',
-      options: {collapsible: true, collapsed: true}
+      description: 'More than four groups? Add as many as you want in the tab "More Image Groups".',
+      options: {collapsible: true, collapsed: false}
     },
     {
       name: 'imageSet2',
       title: 'Images 2',
-      options: {collapsible: true, collapsed: true}
+      options: {collapsible: true, collapsed: false}
     },
     {
       name: 'imageSet3',
       title: 'Images 3',
-      options: {collapsible: true, collapsed: true}
+      options: {collapsible: true, collapsed: false}
     },
     {
       name: 'imageSet4',
       title: 'Images 4',
-      options: {collapsible: true, collapsed: true}
+      options: {collapsible: true, collapsed: false}
     }
   ],
   fields: [
@@ -556,7 +558,7 @@ export default {
       name: 'imageGroups',
       title: 'Images 5, 6, 7 and so on: add as many groups as you want',
       type: 'array',
-      group: 'images',
+      group: ['images', 'moreImages'],
       description:
         'There is no limit. Each group holds one or two pictures; drag the groups to change their order. The first one here is Images 5, the next Images 6, and so on. To place a group in the text, add an Image Group block there and pick its number; any you do not place follow at the end.',
       of: [
