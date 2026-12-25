@@ -3,6 +3,7 @@ import {structureTool} from 'sanity/structure'
 import {visionTool} from '@sanity/vision'
 import {schemaTypes} from './schemas'
 import {MAGAZINE_SECTIONS, MAGAZINE_STATUSES} from './schemas/magazineArticle.js'
+import {WEBSITE_TEXT_PAGES, WEBSITE_TEXT_TYPES} from './schemas/websiteTexts.js'
 import {media} from 'sanity-plugin-media'
 
 import MediaStatsWidget from './components/MediaStatsWidget'
@@ -98,7 +99,24 @@ export default defineConfig({
                   .title('News')
                   .defaultOrdering([{field: 'date', direction: 'desc'}])
               ),
-            
+
+            // ✏️ WEBSITE TEXTS: the fixed texts of the pages, one document per page
+            S.listItem()
+              .title('✏️ Website Texts')
+              .id('website-texts')
+              .child(
+                S.list()
+                  .title('Website Texts')
+                  .items(
+                    WEBSITE_TEXT_PAGES.map(({type, id, title}) =>
+                      S.listItem()
+                        .title(title)
+                        .id(id)
+                        .child(S.document().schemaType(type).documentId(id).title(title))
+                    )
+                  )
+              ),
+
             // 📝 ARTICLES SECTION
             S.listItem()
               .title('📝 Articles')
@@ -547,5 +565,14 @@ export default defineConfig({
 
   schema: {
     types: schemaTypes,
+  },
+
+  // The website texts exist once per page: none can be added, doubled or removed.
+  document: {
+    newDocumentOptions: (options) => options.filter(({templateId}) => !WEBSITE_TEXT_TYPES.includes(templateId)),
+    actions: (actions, {schemaType}) =>
+      WEBSITE_TEXT_TYPES.includes(schemaType)
+        ? actions.filter(({action}) => !['duplicate', 'delete', 'unpublish'].includes(action))
+        : actions,
   },
 })

@@ -17,5 +17,6 @@ import medium from './medium.js'
 import news from './news.js'
 import photographer from './photographer.js'
 import webflowSyncSettings from './webflowSyncSettings.js'
+import websiteTexts from './websiteTexts.js'
 
-export const schemaTypes = [artwork, article, author, category, city, country, creator, finish, imageMarker, location, magazineArticle, magazineIssue, magazinePerson, material, materialType, medium, news, photographer, webflowSyncSettings] 
+export const schemaTypes = [artwork, article, author, category, city, country, creator, finish, imageMarker, location, magazineArticle, magazineIssue, magazinePerson, material, materialType, medium, news, photographer, webflowSyncSettings, ...websiteTexts] 
