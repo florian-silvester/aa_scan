@@ -248,11 +248,13 @@ export default {
       name: 'section1Layout',
       title: 'Section 1 Layout',
       type: 'string',
+      description: 'Full: both pictures the same width, one a little lower. Level: both the same width, on one line. Main: one large, one smaller. Empty means Main.',
       group: 'images',
       fieldset: 'imageSet1',
       options: {
         list: [
           {title: 'Full', value: 'Full'},
+          {title: 'Level', value: 'Level'},
           {title: 'Main', value: 'Main'},
           {title: 'Small', value: 'Small'},
           {title: 'Sticky left', value: 'Sticky left'},
@@ -329,11 +331,13 @@ export default {
       name: 'section2Layout',
       title: 'Section 2 Layout',
       type: 'string',
+      description: 'Full: both pictures the same width, one a little lower. Level: both the same width, on one line. Main: one large, one smaller. Empty means Main.',
       group: 'images',
       fieldset: 'imageSet2',
       options: {
         list: [
           {title: 'Full', value: 'Full'},
+          {title: 'Level', value: 'Level'},
           {title: 'Main', value: 'Main'},
           {title: 'Small', value: 'Small'},
           {title: 'Sticky left', value: 'Sticky left'},
@@ -410,11 +414,13 @@ export default {
       name: 'section3Layout',
       title: 'Section 3 Layout',
       type: 'string',
+      description: 'Full: both pictures the same width, one a little lower. Level: both the same width, on one line. Main: one large, one smaller. Empty means Main.',
       group: 'images',
       fieldset: 'imageSet3',
       options: {
         list: [
           {title: 'Full', value: 'Full'},
+          {title: 'Level', value: 'Level'},
           {title: 'Main', value: 'Main'},
           {title: 'Small', value: 'Small'},
           {title: 'Sticky left', value: 'Sticky left'},
@@ -491,11 +497,13 @@ export default {
       name: 'section4Layout',
       title: 'Section 4 Layout',
       type: 'string',
+      description: 'Full: both pictures the same width, one a little lower. Level: both the same width, on one line. Main: one large, one smaller. Empty means Main.',
       group: 'images',
       fieldset: 'imageSet4',
       options: {
         list: [
           {title: 'Full', value: 'Full'},
+          {title: 'Level', value: 'Level'},
           {title: 'Main', value: 'Main'},
           {title: 'Small', value: 'Small'},
           {title: 'Sticky left', value: 'Sticky left'},
@@ -596,10 +604,11 @@ export default {
               name: 'layout',
               title: 'Layout',
               type: 'string',
-              description: 'Full: both pictures the same width. Main: one large, one smaller. Empty means Main.',
+              description: 'Full: both pictures the same width, one a little lower. Level: both the same width, on one line. Main: one large, one smaller. Empty means Main.',
               options: {
                 list: [
                   {title: 'Full', value: 'Full'},
+                  {title: 'Level', value: 'Level'},
                   {title: 'Main', value: 'Main'},
                   {title: 'Small', value: 'Small'},
                   {title: 'Sticky left', value: 'Sticky left'},
