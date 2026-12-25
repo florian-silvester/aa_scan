@@ -5,22 +5,6 @@ export default {
     "title": "Homepage",
     "address": "/",
     "texts": {
-      "newsHeading": {
-        "label": "Heading",
-        "group": "News",
-        "max": 40,
-        "en": "News",
-        "de": "News"
-      },
-      "newsText": {
-        "label": "Line under it",
-        "group": "News",
-        "max": 180,
-        "long": true,
-        "note": "Also the Google description of the news page.",
-        "en": "Exhibitions, fairs and awards in applied art, craft and design: what’s on now, and where to see it.",
-        "de": "Ausstellungen, Messen und Preise in angewandter Kunst, Handwerk und Design: was gerade läuft und wo es zu sehen ist."
-      },
       "creatorsMarker": {
         "label": "Small label over the pictures",
         "group": "Creators",
@@ -63,6 +47,15 @@ export default {
         "long": true,
         "en": "Art Aurea presents outstanding makers of our time: portraits, works, exhibitions and news from arts, crafts and design.",
         "de": "Art Aurea stellt herausragende Gestalter:innen unserer Zeit vor: Porträts, Arbeiten, Ausstellungen und Aktuelles aus Handwerk, Kunst und Design."
+      },
+      "newsText": {
+        "label": "Google description of the news page",
+        "group": "Browser tab and Google",
+        "max": 180,
+        "long": true,
+        "note": "For the page with all news, not for the homepage.",
+        "en": "Exhibitions, fairs and awards in applied art, craft and design: what’s on now, and where to see it.",
+        "de": "Ausstellungen, Messen und Preise in angewandter Kunst, Handwerk und Design: was gerade läuft und wo es zu sehen ist."
       }
     }
   },
