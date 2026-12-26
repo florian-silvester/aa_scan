@@ -46,6 +46,12 @@ export default {
       initialValue: false,
       description: 'On: the profile stays off the website (lists, search, links) while it is being reviewed. It can still be seen through the preview link (/preview?key=…). Switch off and publish to show it.',
     },
+    {
+      name: 'publishedOn',
+      title: 'Published on',
+      type: 'date',
+      description: 'The day the profile first appeared on the website. The creators page shows the latest first. When you show a hidden profile, set this to that day. If it is empty, the day the profile was created here counts.',
+    },
     // Info Group
     {
       name: 'biography',
