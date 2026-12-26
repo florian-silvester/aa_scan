@@ -7,14 +7,14 @@ export default {
     "texts": {
       "creatorsMarker": {
         "label": "Small label over the pictures",
-        "group": "Creators",
+        "group": "Studios",
         "max": 30,
-        "en": "Creators",
-        "de": "Creators"
+        "en": "Studios",
+        "de": "Ateliers"
       },
       "creatorsLink": {
-        "label": "Link to all creators",
-        "group": "Creators",
+        "label": "Link to all studios",
+        "group": "Studios",
         "max": 30,
         "en": "Discover all",
         "de": "Alle entdecken"
@@ -46,7 +46,7 @@ export default {
         "max": 170,
         "long": true,
         "en": "Art Aurea presents outstanding makers of our time: portraits, works, exhibitions and news from arts, crafts and design.",
-        "de": "Art Aurea stellt herausragende Gestalter:innen unserer Zeit vor: Porträts, Arbeiten, Ausstellungen und Aktuelles aus Handwerk, Kunst und Design."
+        "de": "Art Aurea zeigt herausragende Ateliers unserer Zeit: Porträts, Arbeiten, Ausstellungen und Aktuelles aus Handwerk, Kunst und Design."
       },
       "newsText": {
         "label": "Google description of the news page",
@@ -60,81 +60,81 @@ export default {
     }
   },
   "overviews": {
-    "title": "Creators, stories and news lists",
+    "title": "Studios, Portraits and Current lists",
     "address": "/creator-list",
     "texts": {
       "creatorsHeading": {
         "label": "Heading",
-        "group": "Creators",
+        "group": "Studios",
         "max": 60,
         "note": "Also on the homepage. The materials after it follow the list of mediums.",
         "en": "The finest artisans of our time.",
-        "de": "Die besten Gestalter:innen unserer Zeit."
+        "de": "Die besten Ateliers unserer Zeit."
       },
       "creatorsSearch": {
         "label": "Search field",
-        "group": "Creators",
+        "group": "Studios",
         "max": 26,
-        "en": "Search creators",
-        "de": "Creators suchen"
+        "en": "Search studios",
+        "de": "Ateliers suchen"
       },
       "creatorsTitle": {
         "label": "Page title for browser tab and Google",
-        "group": "Creators",
+        "group": "Studios",
         "max": 60,
-        "en": "Creators",
-        "de": "Creators"
+        "en": "Studios",
+        "de": "Ateliers"
       },
       "creatorsDescription": {
         "label": "Google description",
-        "group": "Creators",
+        "group": "Studios",
         "max": 170,
         "long": true,
         "en": "Ceramics, jewelry, glass, metal, wood and textiles: the makers Art Aurea presents, with their works and where to find them.",
-        "de": "Keramik, Schmuck, Glas, Metall, Holz und Textil: die Gestalter:innen, die Art Aurea vorstellt, mit ihren Arbeiten und wo sie zu finden sind."
+        "de": "Keramik, Schmuck, Glas, Metall, Holz und Textil: die Ateliers, die Art Aurea vorstellt, mit ihren Arbeiten und wo sie zu finden sind."
       },
       "storiesHeading": {
         "label": "Heading, first line",
-        "group": "Stories",
+        "group": "Portraits",
         "max": 45,
         "en": "Portraits from the magazine:",
         "de": "Porträts aus dem Magazin:"
       },
       "storiesHeadingSecond": {
         "label": "Heading, second line",
-        "group": "Stories",
+        "group": "Portraits",
         "max": 70,
         "en": "the makers of our time, in their own words",
-        "de": "die Gestalter:innen unserer Zeit, in ihren eigenen Worten"
+        "de": "die Menschen hinter den Arbeiten, in ihren eigenen Worten"
       },
       "storiesSearch": {
         "label": "Search field",
-        "group": "Stories",
+        "group": "Portraits",
         "max": 26,
-        "en": "Search stories",
-        "de": "Stories suchen"
+        "en": "Search portraits",
+        "de": "Porträts suchen"
       },
       "storiesTitle": {
         "label": "Page title for browser tab and Google",
-        "group": "Stories",
+        "group": "Portraits",
         "max": 60,
-        "en": "Stories",
-        "de": "Stories"
+        "en": "Portraits",
+        "de": "Porträts"
       },
       "storiesDescription": {
         "label": "Google description",
-        "group": "Stories",
+        "group": "Portraits",
         "max": 170,
         "long": true,
         "en": "Portraits and studio visits from Art Aurea: the makers of our time, in their own words.",
-        "de": "Porträts und Atelierbesuche aus Art Aurea: die Gestalter:innen unserer Zeit, in ihren eigenen Worten."
+        "de": "Porträts und Atelierbesuche aus Art Aurea: die Menschen hinter den Arbeiten, in ihren eigenen Worten."
       },
       "newsTitle": {
         "label": "Page title for browser tab and Google",
-        "group": "News",
+        "group": "Current",
         "max": 60,
         "en": "Current",
-        "de": "Current"
+        "de": "Aktuell"
       }
     }
   },
@@ -190,7 +190,7 @@ export default {
         "group": "Choosing",
         "max": 110,
         "en": "Every story on artaurea.com, read online",
-        "de": "Alle Stories auf artaurea.com, online lesen"
+        "de": "Alle Beiträge auf artaurea.com, online lesen"
       },
       "perYear": {
         "label": "Price for a year",
@@ -240,7 +240,7 @@ export default {
         "max": 900,
         "long": true,
         "en": "Art Aurea is an international bilingual magazine for arts, crafts and design. The magazine chronicles the most significant contemporary and historical developments worldwide. Portraits of outstanding artists, designers and manufactories as well as reports about exhibitions provide orientation for makers, collectors and aficionados. Art Aurea is published twice a year, in larger issues, bilingual in German and English.",
-        "de": "Art Aurea ist ein internationales, zweisprachiges Magazin für gestaltendes Handwerk, Kunst und Design. Es begleitet die wichtigsten zeitgenössischen und historischen Entwicklungen weltweit. Porträts herausragender Künstler:innen, Gestalter:innen und Manufakturen sowie Berichte über Ausstellungen bieten Orientierung für alle, die gestalten, sammeln oder sich dafür begeistern. Art Aurea erscheint zweimal im Jahr in umfangreichen Ausgaben, zweisprachig auf Deutsch und Englisch."
+        "de": "Art Aurea ist ein internationales, zweisprachiges Magazin für gestaltendes Handwerk, Kunst und Design. Es begleitet die wichtigsten zeitgenössischen und historischen Entwicklungen weltweit. Porträts herausragender Ateliers und Manufakturen sowie Berichte über Ausstellungen bieten Orientierung für alle, die gestalten, sammeln oder sich dafür begeistern. Art Aurea erscheint zweimal im Jahr in umfangreichen Ausgaben, zweisprachig auf Deutsch und Englisch."
       },
       "singleTitle": {
         "label": "Single issues, title",
@@ -641,7 +641,7 @@ export default {
         "max": 300,
         "long": true,
         "en": "Subscribers read every story. Enter the email you subscribed with and we’ll send you a link to sign in.",
-        "de": "Mit einem Abonnement lesen Sie alle Stories. Geben Sie die E-Mail-Adresse Ihres Abonnements ein, und wir senden Ihnen einen Link zum Anmelden."
+        "de": "Mit einem Abonnement lesen Sie alle Beiträge. Geben Sie die E-Mail-Adresse Ihres Abonnements ein, und wir senden Ihnen einen Link zum Anmelden."
       },
       "email": {
         "label": "Email",
@@ -712,7 +712,7 @@ export default {
         "group": "Once signed in",
         "max": 160,
         "en": "You’re signed in. Every story is open to you.",
-        "de": "Sie sind angemeldet. Alle Stories stehen Ihnen offen."
+        "de": "Sie sind angemeldet. Alle Beiträge stehen Ihnen offen."
       },
       "noSubscription": {
         "label": "Without a subscription",
@@ -764,7 +764,7 @@ export default {
         "max": 170,
         "long": true,
         "en": "Sign in to read every story on Art Aurea.",
-        "de": "Melden Sie sich an und lesen Sie alle Stories auf Art Aurea."
+        "de": "Melden Sie sich an und lesen Sie alle Beiträge auf Art Aurea."
       }
     }
   }

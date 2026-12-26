@@ -143,7 +143,7 @@ export default {
     },
     {
       name: 'creator',
-      title: 'Creator',
+      title: 'Studio',
       type: 'reference',
       to: [{type: 'creator'}],
       fieldset: 'basicInfo',
@@ -312,7 +312,7 @@ export default {
       title: 'Maker (Legacy)',
       type: 'reference',
       to: [{type: 'creator'}],
-      description: 'Legacy maker field - use Creator field instead',
+      description: 'Legacy maker field - use Studio field instead',
       hidden: true
     },
     {

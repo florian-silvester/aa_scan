@@ -272,7 +272,7 @@ export default function MediaStatsWidget() {
 
           <Card padding={3} radius={2} tone="default">
             <Stack space={2}>
-              <Text weight="medium" size={1}>Total Creators</Text>
+              <Text weight="medium" size={1}>Total Studios</Text>
               <Text size={2} weight="bold">{stats?.totalCreators}</Text>
             </Stack>
           </Card>

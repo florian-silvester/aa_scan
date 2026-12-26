@@ -198,12 +198,12 @@ export default {
     },
     {
       name: 'promotedTo',
-      title: 'Website Article',
+      title: 'Website Portrait',
       type: 'reference',
       group: 'archive',
       to: [{type: 'article'}],
       weak: true,
-      description: 'The website article made from this magazine article'
+      description: 'The website portrait made from this magazine article'
     },
     {
       name: 'sourceFolder',

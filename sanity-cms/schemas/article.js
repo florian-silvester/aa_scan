@@ -3,7 +3,7 @@ import {screenProblem} from '../lib/screenImage'
 
 export default {
   name: 'article',
-  title: 'Article',
+  title: 'Portrait',
   type: 'document',
   groups: [
     {name: 'metadata', title: 'Metadata'},
@@ -51,11 +51,11 @@ export default {
     // METADATA
     {
       name: 'featuredCreator',
-      title: 'Featured Creator',
+      title: 'Featured Studio',
       type: 'reference',
       group: 'metadata',
       to: [{type: 'creator'}],
-      description: 'The creator/artist featured in this article',
+      description: 'The studio this portrait is about',
       initialValue: async (value, context) => {
         const {document, getClient} = context
         const creatorName = document?.creatorName
@@ -85,15 +85,15 @@ export default {
     },
     {
       name: 'creatorName',
-      title: 'Creator Name',
+      title: 'Name',
       type: 'string',
       group: 'metadata',
       validation: Rule => Rule.required(),
-      description: 'Creator name (one language, typically German)'
+      description: 'Name of the person or studio (one language, typically German)'
     },
     {
       name: 'title',
-      title: 'Article Title',
+      title: 'Portrait Title',
       type: 'object',
       group: 'metadata',
       validation: Rule => Rule.required(),
@@ -145,7 +145,7 @@ export default {
       title: 'Introduction',
       type: 'object',
       group: 'hero',
-      description: 'Article introduction (separate from main text)',
+      description: 'Introduction (separate from main text)',
       fields: [
         {
           name: 'en',
@@ -193,10 +193,10 @@ export default {
     // FULL TEXT (body only - no headlines or intro)
     {
       name: 'fullText',
-      title: 'Full Article Text',
+      title: 'Full Text',
       type: 'object',
       group: 'hero',
-      description: 'Article body text. Insert Image Group blocks where images should appear. Their places in the German text count for both languages, so English and German always have the same layout.',
+      description: 'Body text. Insert Image Group blocks where images should appear. Their places in the German text count for both languages, so English and German always have the same layout.',
       fields: [
         {
           name: 'en',
@@ -648,7 +648,7 @@ export default {
       group: 'final',
       fieldset: 'craftProperties',
       of: [{type: 'reference', to: [{type: 'material'}]}],
-      description: 'Select relevant materials for this article'
+      description: 'Select relevant materials for this portrait'
     },
     {
       name: 'medium',
@@ -657,7 +657,7 @@ export default {
       group: 'final',
       fieldset: 'craftProperties',
       of: [{type: 'reference', to: [{type: 'medium'}]}],
-      description: 'Select relevant mediums for this article'
+      description: 'Select relevant mediums for this portrait'
     },
     {
       name: 'finishes',
@@ -666,7 +666,7 @@ export default {
       group: 'final',
       fieldset: 'craftProperties',
       of: [{type: 'reference', to: [{type: 'finish'}]}],
-      description: 'Select relevant finishes for this article'
+      description: 'Select relevant finishes for this portrait'
     },
     
     // PUBLICATION INFO (separate group after Connections)
@@ -692,7 +692,7 @@ export default {
       group: 'publication',
       fieldset: 'publicationDetails',
       of: [{type: 'reference', to: [{type: 'author'}]}],
-      description: 'Article authors'
+      description: 'Authors of this portrait'
     },
     {
       name: 'photographers',
@@ -709,7 +709,7 @@ export default {
       type: 'string',
       group: 'publication',
       fieldset: 'publicationDetails',
-      description: 'Credit line on the story page, as written (e.g. "Birgit Sonna")'
+      description: 'Credit line on the portrait\'s page, as written (e.g. "Birgit Sonna")'
     },
     {
       name: 'photoCredit',
@@ -717,7 +717,7 @@ export default {
       type: 'string',
       group: 'publication',
       fieldset: 'publicationDetails',
-      description: 'Credit line on the story page, as written (e.g. "Robbie Lawrence, Mathias Rümmler")'
+      description: 'Credit line on the portrait\'s page, as written (e.g. "Robbie Lawrence, Mathias Rümmler")'
     },
 
     // LANDING PAGE
@@ -727,7 +727,7 @@ export default {
       type: 'boolean',
       group: 'landing',
       description:
-        'The website opens with the featured articles, the newest Publication Date first, four at most. While none is featured, it shows the three newest.'
+        'The website opens with the featured portraits, the newest Publication Date first, four at most. While none is featured, it shows the three newest.'
     },
     {
       name: 'landingImage',
@@ -747,7 +747,7 @@ export default {
           if (!document?.featured) return true
           const problem = screenProblem(document.heroImage)
           return problem
-            ? `The Hero Image ${problem}. To feature this article, pick a landscape picture at least 2000 pixels wide here.`
+            ? `The Hero Image ${problem}. To feature this portrait, pick a landscape picture at least 2000 pixels wide here.`
             : true
         })
     }
@@ -764,7 +764,7 @@ export default {
     prepare(selection) {
       const { creatorName, titleEn, titleDe, authors, date, media } = selection
       const title = titleEn || titleDe || 'Untitled'
-      const displayName = creatorName || 'No Creator'
+      const displayName = creatorName || 'No Name'
       const byLine = authors?.[0] || ''
       return {
         title: displayName,

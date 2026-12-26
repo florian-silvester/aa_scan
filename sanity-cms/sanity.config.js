@@ -21,16 +21,18 @@ export default defineConfig({
         S.list()
           .title('Art Aurea CMS')
           .items([
-            // 👤 PROFILES SECTION (Most Important)
+            // 👤 STUDIOS (as the website names them; the type is still creator, the ids keep old links working)
             S.listItem()
-              .title('👤 Profiles')
+              .id('profiles')
+              .title('👤 Studios')
               .child(
                 S.list()
-                  .title('Profiles')
+                  .title('Studios')
                   .items([
                     S.listItem()
-                      .title('All Profiles')
-                      .child(S.documentTypeList('creator').title('All Profiles')),
+                      .id('allProfiles')
+                      .title('All Studios')
+                      .child(S.documentTypeList('creator').title('All Studios')),
                     S.listItem()
                       .title('🙈 Hidden on website')
                       .child(S.documentTypeList('creator').title('Hidden on website').filter('_type == "creator" && hidden == true')),
@@ -44,11 +46,13 @@ export default defineConfig({
                           .title('By Tier')
                           .items([
                             S.listItem()
-                              .title('💰 Paid Profiles')
-                              .child(S.documentTypeList('creator').title('Paid Profiles').filter('_type == "creator" && tier == "paid"')),
+                              .id('paidProfiles')
+                              .title('💰 Paid Studios')
+                              .child(S.documentTypeList('creator').title('Paid Studios').filter('_type == "creator" && tier == "paid"')),
                             S.listItem()
-                              .title('🆓 Free Profiles')
-                              .child(S.documentTypeList('creator').title('Free Profiles').filter('_type == "creator" && tier == "free"')),
+                              .id('freeProfiles')
+                              .title('🆓 Free Studios')
+                              .child(S.documentTypeList('creator').title('Free Studios').filter('_type == "creator" && tier == "free"')),
                           ])
                       ),
                     
@@ -76,7 +80,7 @@ export default defineConfig({
                                 .title(category.name)
                                 .child(
                                   S.documentList()
-                                    .title(`${category.name} Profiles`)
+                                    .title(`${category.name} Studios`)
                                     .filter('_type == "creator" && category._ref == $categoryId')
                                     .params({ categoryId: category._id })
                                 )
@@ -91,12 +95,13 @@ export default defineConfig({
             
             S.divider(),
 
-            // 🗞️ NEWS: short dated reports for the front page, newest first
+            // 🗞️ CURRENT (as the website names it; the type is still news): short dated reports for the front page, newest first
             S.listItem()
-              .title('🗞️ News')
+              .id('news')
+              .title('🗞️ Current')
               .child(
                 S.documentTypeList('news')
-                  .title('News')
+                  .title('Current')
                   .defaultOrdering([{field: 'date', direction: 'desc'}])
               ),
 
@@ -117,26 +122,30 @@ export default defineConfig({
                   )
               ),
 
-            // 📝 ARTICLES SECTION
+            // 📝 PORTRAITS (as the website names them; the type is still article)
             S.listItem()
-              .title('📝 Articles')
+              .id('articles')
+              .title('📝 Portraits')
               .child(
                 S.list()
-                  .title('Articles')
+                  .title('Portraits')
                   .items([
                     S.listItem()
-                      .title('All Articles')
-                      .child(S.documentTypeList('article').title('All Articles')),
+                      .id('allArticles')
+                      .title('All Portraits')
+                      .child(S.documentTypeList('article').title('All Portraits')),
                     S.listItem()
                       .title('Featured on the Landing Page')
                       .child(S.documentTypeList('article').title('Featured on the Landing Page').filter('_type == "article" && featured == true')),
                     S.divider(),
                     S.listItem()
-                      .title('Published Articles')
-                      .child(S.documentTypeList('article').title('Published Articles').filter('_type == "article" && defined(date)')),
+                      .id('publishedArticles')
+                      .title('Published Portraits')
+                      .child(S.documentTypeList('article').title('Published Portraits').filter('_type == "article" && defined(date)')),
                     S.listItem()
-                      .title('Draft Articles')
-                      .child(S.documentTypeList('article').title('Draft Articles').filter('_type == "article" && !defined(date)')),
+                      .id('draftArticles')
+                      .title('Draft Portraits')
+                      .child(S.documentTypeList('article').title('Draft Portraits').filter('_type == "article" && !defined(date)')),
                     S.divider(),
                     S.listItem()
                       .title('✍️ Authors')

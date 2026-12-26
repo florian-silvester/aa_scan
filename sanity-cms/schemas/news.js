@@ -83,7 +83,7 @@ const captionedImage = {
 
 export default {
   name: 'news',
-  title: 'News',
+  title: 'Current',
   type: 'document',
   groups: [
     {name: 'content', title: 'Content', default: true},
@@ -216,10 +216,10 @@ export default {
     // CONNECTIONS
     {
       name: 'creators',
-      title: 'Creators',
+      title: 'Studios',
       type: 'array',
       group: 'connections',
-      description: 'Creators in the report who have a profile; the report links to them.',
+      description: 'Studios in the report that have a page of their own; the report links to them.',
       of: [{type: 'reference', to: [{type: 'creator'}], weak: true}],
     },
     {
@@ -228,7 +228,7 @@ export default {
       type: 'array',
       group: 'connections',
       description:
-        'A list of names in the text ("…works by: Sharareh Aghaei (DE), Miriam Arentz (DE) and …") becomes a list on the site by itself, and every name with a profile links to it. For the others, add their website or Instagram here, the name written as in the text.',
+        'A list of names in the text ("…works by: Sharareh Aghaei (DE), Miriam Arentz (DE) and …") becomes a list on the site by itself, and every name with a studio page links to it. For the others, add their website or Instagram here, the name written as in the text.',
       of: [
         {
           name: 'nameLink',

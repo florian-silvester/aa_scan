@@ -2,7 +2,7 @@ import {CreatorArtworksView} from '../components/CreatorArtworksView'
 
 export default {
   name: 'creator',
-  title: 'Creator',
+  title: 'Studio',
   type: 'document',
   fieldsets: [
     {
@@ -116,7 +116,7 @@ export default {
       type: 'reference',
       to: [{type: 'city'}, {type: 'country'}],
       fieldset: 'info',
-      description: 'Where the creator lives and works: a city (which carries its country), or only a country when the city is unknown',
+      description: 'Where the person or studio lives and works: a city (which carries its country), or only a country when the city is unknown',
     },
     {
       name: 'birthYear',
@@ -130,7 +130,7 @@ export default {
       type: 'array',
       of: [{type: 'reference', to: [{type: 'location'}]}],
       fieldset: 'info',
-      description: 'Studios, galleries, museums, or shops associated with this creator',
+      description: 'Studios, galleries, museums, or shops associated with this studio',
     },
     // Artworks Group
     {
@@ -171,7 +171,7 @@ export default {
           ]
         }
       ],
-      description: 'Image of the creator\'s studio/workspace',
+      description: 'Image of the workspace',
     },
     {
       name: 'portraitImage',
@@ -193,7 +193,7 @@ export default {
           ]
         }
       ],
-      description: 'Portrait photograph of the creator',
+      description: 'Portrait photograph of the person or people',
     },
     {
       name: 'slug',
@@ -221,7 +221,7 @@ export default {
       type: 'array',
       of: [{type: 'reference', to: [{type: 'medium'}]}],
       fieldset: 'craftProperties',
-      description: 'Auto-aggregated: All unique medium types from this creator\'s artworks',
+      description: 'Auto-aggregated: All unique medium types from this studio\'s artworks',
       readOnly: true,
     },
     {
@@ -230,7 +230,7 @@ export default {
       type: 'array',
       of: [{type: 'reference', to: [{type: 'material'}]}],
       fieldset: 'craftProperties',
-      description: 'Auto-aggregated: All unique materials from this creator\'s artworks',
+      description: 'Auto-aggregated: All unique materials from this studio\'s artworks',
       readOnly: true,
     },
     {
@@ -239,7 +239,7 @@ export default {
       type: 'array',
       of: [{type: 'reference', to: [{type: 'materialType'}]}],
       fieldset: 'craftProperties',
-      description: 'Auto-aggregated: All unique material types from this creator\'s artworks',
+      description: 'Auto-aggregated: All unique material types from this studio\'s artworks',
       readOnly: true,
     },
     {
@@ -248,7 +248,7 @@ export default {
       type: 'array',
       of: [{type: 'reference', to: [{type: 'finish'}]}],
       fieldset: 'craftProperties',
-      description: 'Auto-aggregated: All unique finishes from this creator\'s artworks',
+      description: 'Auto-aggregated: All unique finishes from this studio\'s artworks',
       readOnly: true,
     },
   ],
